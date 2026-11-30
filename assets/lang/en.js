@@ -331,6 +331,7 @@ window.SITE_EN = {
   "km.p3l2": "2013 - Amtek Kazan: endoscopic surgery, disinfection and sterilization methods",
   "km.p3l3": "2016-2019 - Razumovsky Medical University",
   "km.p1name": "Galymjan Duysenov",
+  "alt.p2": "Tolkyn Tulegenova, endocrinologist",
   "km.p2name": "Tolkyn Tulegenova",
   "km.p3name": "Yuliana Fogelzang",
   "km.kick": "Team",
