@@ -343,6 +343,7 @@ window.SITE_EN = {
   "km.p4l6": "2024 - IFSO Observership: bariatric and metabolic surgery, pH monitoring, anti-reflux surgery, Yotsuya Medical Cube, Tokyo, Japan",
   "km.p4l7": "2025 - Medtronic Digitrapper Training in pH impedance monitoring",
   "alt.p4": "Bakhtiyar Yelembayev, bariatric surgeon",
+  "alt.p3": "Yuliana Fogelzang, head nurse",
   "km.p1name": "Galymjan Duysenov",
   "alt.p2": "Tolkyn Tulegenova, endocrinologist",
   "km.p2name": "Tolkyn Tulegenova",
