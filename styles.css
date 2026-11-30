@@ -980,3 +980,18 @@ body:has(#zapis:not(.lt)) .ftr{padding-top:clamp(56px,6vw,90px);border-top:1px s
 @media(min-width:900px) and (max-height:820px){.hero-home .hbadge{padding:10px 14px 10px 10px}.hero-home .hbadge-i{width:64px}.hero-home .hbadge-t b{font-size:1.2rem}.hero-home .hb-s{font-size:.74rem}}
 @media(min-width:900px){.hero-home .hb-k{letter-spacing:.1em;white-space:nowrap}}
 @media(min-width:900px) and (max-height:760px){.hero-home .hb-s{display:none}.hero-home .hcalc-g{width:min(100%,190px)}.hero-home .hcalc{gap:7px}}
+
+/* ===== 30.11.2026: карточки сотрудников по анкетам ===== */
+.staff-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.staff-ph{aspect-ratio:4/5}
+.staff h3{font-size:clamp(1.1rem,1.4vw,1.3rem)}
+.staff .staff-role{color:#7d5f1c;font-weight:600;margin-top:6px}
+.staff .staff-meta,.staff .staff-lang{margin-top:4px}
+.staff-more{margin-top:14px;border-top:1px solid rgba(7,15,34,.12)}
+.staff-more summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;font-size:.92rem;font-weight:600}
+.staff-more summary::-webkit-details-marker{display:none}
+.staff-more summary::after{content:"+";flex:none;width:28px;height:28px;font-family:system-ui,sans-serif;border-radius:50%;border:1px solid rgba(7,15,34,.18);display:grid;place-items:center;font-size:1.1rem;line-height:1;font-weight:400;transition:transform var(--t2) var(--e)}
+.staff-more[open] summary::after{transform:rotate(45deg)}
+.staff-more ul{margin:0;padding:0 0 8px 18px;font-size:.88rem;line-height:1.45;color:var(--mut)}
+.staff-more li+li{margin-top:6px}
+@media(max-width:899px){.staff-grid{grid-template-columns:minmax(0,1fr)}.staff{display:grid;grid-template-columns:96px minmax(0,1fr);column-gap:16px}.staff .staff-ph{grid-row:span 4;aspect-ratio:4/5}.staff h3{margin-top:0}.staff-more{grid-column:1/-1}}
