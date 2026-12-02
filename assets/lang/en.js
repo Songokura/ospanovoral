@@ -19,7 +19,7 @@ window.SITE_EN = {
   "alt.office": "Professor Ospanov in his office",
   "alt.oper": "Laparoscopic surgery at the center",
   "alt.portrait": "Professor Oral Ospanov with state awards",
-  "alt.prep": "A nurse of the center preparing instruments",
+  "alt.prep": "Reception desk of Professor Ospanov's center",
   "alt.prof": "Professor Oral Ospanov in the operating room of the center",
   "alt.recep": "Reception of the Professor Oral Ospanov Surgery Center",
   "alt.sr": "Article on the FundoRing method in Scientific Reports",
