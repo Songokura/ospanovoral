@@ -1000,3 +1000,7 @@ body:has(#zapis:not(.lt)) .ftr{padding-top:clamp(56px,6vw,90px);border-top:1px s
 .staff-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(min-width:900px) and (max-width:1199px){.staff-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:899px){.staff-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ===== 02.12.2026: пять карточек команды ===== */
+@media(min-width:1200px){.staff-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(min-width:900px) and (max-width:1199px){.staff-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
