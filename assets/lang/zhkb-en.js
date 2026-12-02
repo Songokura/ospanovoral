@@ -76,7 +76,7 @@ window.PAGE_EN = {
   "zh.a2p": "Minimal trauma and very small incisions.",
   "zh.a3h": "1-2&nbsp;days in hospital",
   "zh.a3p": "In some cases the operation can be done as an outpatient procedure.",
-  "zh.a4h": "Back to work within 20&nbsp;days",
+  "zh.a4h": "Quick return to work",
   "zh.a4p": "Fast recovery of working capacity after the operation.",
   "zh.ad.h2": "Advantages of laparoscopic gallbladder removal"
 };

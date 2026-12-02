@@ -14,6 +14,7 @@ window.PAGE_EN = {
   "art.zh": "The gallbladder with stones is removed completely through 3-4 punctures.",
   "art.gg": "Sympathectomy for hyperhidrosis and Raynaud's disease: interrupting the nerve fibers of the sympathetic trunk.",
   "alt.ill": "Medical diagram of the operation",
+  "alt.fr": "Medical diagram of the FundoRing operation",
   "dd.ph": "pH-impedance monitoring",
   "pr.kick": "Cost",
   "pr.h2": "Cost of treatment",

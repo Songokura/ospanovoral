@@ -1004,3 +1004,14 @@ body:has(#zapis:not(.lt)) .ftr{padding-top:clamp(56px,6vw,90px);border-top:1px s
 /* ===== 02.12.2026: пять карточек команды ===== */
 @media(min-width:1200px){.staff-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(min-width:900px) and (max-width:1199px){.staff-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* гипергидроз: блоки и иллюстрации 02.12.2026 */
+/* gipergidroz: блоки гипергидроз / блашинг / операция */
+.hh-sym{margin:6px 0 10px}
+.hh-sym li{padding:10px 20px;font-size:clamp(1rem,1.4vw,1.2rem)}
+.hh-rows{grid-template-columns:minmax(0,1fr)}
+.hh-rows li{padding:18px 0}
+.hh-rows li:last-child{margin-bottom:0}
+.hh-art img{display:block;width:100%;height:auto;max-width:560px;margin-inline:auto}
+.duo-ph.hh-art::before{display:none}
+@media(max-width:899px){.hh-art img{max-width:420px}}
