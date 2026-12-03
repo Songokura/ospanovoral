@@ -904,7 +904,7 @@ h3{font-family:var(--fd);font-weight:400;font-size:1.3rem;line-height:1.25}
 .prices dt{font-size:.94rem;min-width:0}
 .prices dd{flex:none;font-weight:500;white-space:nowrap;text-align:right}
 @media(max-width:420px){.prices>div{flex-direction:column;gap:2px}.prices dd{text-align:left}}
-.prices-lp{max-width:900px;margin-top:8px}.op-photo img{width:100%;height:auto;border-radius:20px;aspect-ratio:3/4;object-fit:cover}
+.prices-lp{margin-top:8px}.op-photo img{width:100%;height:auto;border-radius:20px;aspect-ratio:3/4;object-fit:cover}
 /* 26.11.2026: форма записи на тёмном блоке, подвал без утренней полосы после тёмного блока */
 .sec:not(.lt) .form input,.sec:not(.lt) .form select,.sec:not(.lt) .form textarea{background:rgba(255,255,255,.07);border-color:rgba(200,214,245,.28);color:#fff}
 .sec:not(.lt) .form input:focus,.sec:not(.lt) .form select:focus,.sec:not(.lt) .form textarea:focus{background:rgba(255,255,255,.12);border-color:var(--gold)}
@@ -1004,6 +1004,14 @@ body:has(#zapis:not(.lt)) .ftr{padding-top:clamp(56px,6vw,90px);border-top:1px s
 /* ===== 02.12.2026: пять карточек команды ===== */
 @media(min-width:1280px){.staff-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media(min-width:900px) and (max-width:1279px){.staff-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* 03.12.2026: карточки команды одной высоты, строки выровнены, рамка у фото */
+.staff-ph.has-img{border:1px solid rgba(184,148,67,.5);box-shadow:0 14px 30px -22px rgba(7,15,34,.45)}
+@media(min-width:900px){
+.staff-grid{align-items:stretch;row-gap:clamp(30px,3vw,44px)}
+.staff{display:grid;grid-row:span 6;grid-template-rows:subgrid;row-gap:0;align-content:start}
+.staff>.staff-ph{grid-row:1}.staff>h3{grid-row:2}.staff>.staff-role{grid-row:3}.staff>.staff-meta{grid-row:4}.staff>.staff-lang{grid-row:5}
+.staff>.staff-more{grid-row:6;align-self:start}
+}
 
 /* гипергидроз: блоки и иллюстрации 02.12.2026 */
 /* gipergidroz: блоки гипергидроз / блашинг / операция */
@@ -1015,3 +1023,9 @@ body:has(#zapis:not(.lt)) .ftr{padding-top:clamp(56px,6vw,90px);border-top:1px s
 .hh-art img{display:block;width:100%;height:auto;max-width:560px;margin-inline:auto}
 .duo-ph.hh-art::before{display:none}
 @media(max-width:899px){.hh-art img{max-width:420px}}
+
+/* 03.12.2026: таблица цен на страницах направлений в масштабе остальных блоков */
+.prices-lp{max-width:none}
+.prices-lp>div{padding:clamp(16px,1.6vw,22px) 0}
+.prices-lp dt{font-size:clamp(1.02rem,1.3vw,1.25rem)}
+.prices-lp dd{font:500 clamp(1.1rem,1.6vw,1.5rem)/1.2 var(--fd)}
