@@ -1002,7 +1002,11 @@ body:has(#zapis:not(.lt)) .ftr{padding-top:clamp(56px,6vw,90px);border-top:1px s
 @media(max-width:899px){.staff-grid{grid-template-columns:minmax(0,1fr)}}
 
 /* ===== 02.12.2026: пять карточек команды ===== */
-@media(min-width:900px){.staff-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.staff-ph.has-img{aspect-ratio:1}.staff-ph.has-img img{object-position:50% 12%}}
+@media(min-width:1280px){.staff-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(min-width:900px) and (max-width:1279px){.staff-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* 04.12.2026: административно-хозяйственная служба отдельной подгруппой */
+.staff-sub{font:400 clamp(1.25rem,1.8vw,1.6rem)/1.25 var(--fd);margin-top:clamp(44px,5vw,72px);padding-top:clamp(24px,2.6vw,34px);border-top:1px solid rgba(7,15,34,.12)}
+.staff-grid-adm{margin-top:clamp(20px,2.2vw,30px)}
 /* 03.12.2026: карточки команды одной высоты, строки выровнены, рамка у фото */
 .staff-ph.has-img{border:1px solid rgba(184,148,67,.5);box-shadow:0 14px 30px -22px rgba(7,15,34,.45)}
 @media(min-width:900px){
