@@ -1,4 +1,5 @@
 window.PAGE_EN = {
+"credit.artsign":"Website developed by",
   "dd.gg": "Hyperhidrosis and Raynaud's disease",
   "dd.zh": "Gallstone disease",
   "dd.gr": "Hernias",

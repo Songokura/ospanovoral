@@ -1,4 +1,5 @@
 window.SITE_EN = {
+"credit.artsign":"Website developed by",
   "meta.title": "Obesity and type 2 diabetes treatment in Astana - Professor Oral Ospanov Surgery Center",
   "meta.desc": "Laparoscopic surgery for obesity and type 2 diabetes, GERD, hyperhidrosis and gallstone disease. Operations are performed by Professor Oral Ospanov, with more than 30 years of surgical experience. Astana, Mangilik El 72. Cost - from 500,000 ₸.",
   "a.lang": "Language",

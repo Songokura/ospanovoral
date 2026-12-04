@@ -1,4 +1,5 @@
 window.PV_EN = {
+"credit.artsign":"Website developed by",
   "pv.title": "Privacy policy - Professor Oral Ospanov Surgery Center",
   "pv.home": "Home",
   "pv.logo": "Professor Oral Ospanov Center for Obesity and Diabetes Surgery",
