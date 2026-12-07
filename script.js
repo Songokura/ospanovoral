@@ -35,9 +35,9 @@
     $$('[data-i18n]').forEach(function (el) { el.innerHTML = t(el.getAttribute('data-i18n')); });
     $$('[data-i18n-alt]').forEach(function (el) { el.setAttribute('alt', t(el.getAttribute('data-i18n-alt'))); });
     $$('[data-i18n-aria]').forEach(function (el) { el.setAttribute('aria-label', t(el.getAttribute('data-i18n-aria'))); });
-    /* английская версия логотипа: тот же знак, надпись по вывеске центра */
+    /* логотип по языку: тот же знак, надпись EN - по вывеске центра, KZ - из глифов шрифта логотипа */
     $$('img[src*="assets/logo/logo"]').forEach(function (im) {
-      im.setAttribute('src', im.getAttribute('src').replace(/logo(-en)?\.svg/, l === 'en' ? 'logo-en.svg' : 'logo.svg'));
+      im.setAttribute('src', im.getAttribute('src').replace(/logo(-en|-kk)?\.svg/, l === 'en' ? 'logo-en.svg' : l === 'kk' ? 'logo-kk.svg' : 'logo.svg'));
     });
     d.title = t('meta.title');
     var md = $('meta[name="description"]'); if (md) md.content = t('meta.desc');
