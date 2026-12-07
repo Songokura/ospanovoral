@@ -9,4 +9,4 @@ Allow: /
 Disallow: /assets/lang/
 Disallow: /*lang=kk
 
-Sitemap: https://ospanovoral.kz/sitemap.xml
+Sitemap: https://med-oralospanov.kz/sitemap.xml
