@@ -1170,3 +1170,41 @@ html[lang="en"] .fig .ji{display:none}
 .ar-btns .btn{text-align:left}
 .sci-l a,.pub-main .sci-l a{background:var(--red);border-color:var(--red);color:#fff;box-shadow:0 10px 30px -14px rgba(184,13,26,.7)}
 .sci-l a:hover,.pub-main .sci-l a:hover{background:#9c0b16;border-color:#9c0b16}
+/* список публикаций, редакция 07.12.2026: тёмная голова + карточки с «обложкой» журнала */
+.pubp .ftr-sky{display:none}
+.pubp .ftr{padding-top:clamp(56px,6vw,90px)}
+.pl-hero{position:relative;overflow:hidden;padding:calc(var(--hdr) + clamp(28px,4vw,56px)) 0 clamp(48px,6vw,88px);background:radial-gradient(120% 90% at 85% 0%,rgba(233,196,106,.14),transparent 55%),linear-gradient(180deg,var(--night),var(--ward))}
+.pl-hero::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:linear-gradient(90deg,transparent,rgba(233,196,106,.5),transparent)}
+.pl-hero .crumbs{color:var(--mut)}
+.pl-hero .crumbs a{text-decoration-color:rgba(174,186,214,.4)}
+.pl-hero h1{font-size:clamp(2.3rem,5.4vw,4.6rem);line-height:1.04;color:#fff}
+.pl-hero .lead{max-width:none;margin-bottom:clamp(28px,3vw,40px)}
+.pl-hero .sci{margin:0}
+.pl-body{padding:clamp(40px,5vw,80px) 0 clamp(56px,7vw,100px)}
+.pc-list{display:grid;gap:clamp(18px,2vw,28px)}
+.pc{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -45px rgba(11,23,48,.45);transition:transform var(--t2) var(--e),box-shadow var(--t2) var(--e)}
+.pc:hover{transform:translateY(-3px);box-shadow:0 40px 70px -40px rgba(11,23,48,.5)}
+.pc-plate{position:relative;display:flex;flex-direction:column;gap:6px;padding:clamp(22px,2.4vw,32px);background:linear-gradient(160deg,var(--blue),var(--night));color:#fff;overflow:hidden}
+.pc-plate::before{content:"";position:absolute;right:-30%;bottom:-40%;width:110%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(233,196,106,.28);box-shadow:0 0 0 28px rgba(233,196,106,.04),0 0 0 56px rgba(233,196,106,.03)}
+.pc-j{font-size:12.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.pc-y{font:300 clamp(3.2rem,5vw,4.6rem)/1 var(--fd);letter-spacing:-.03em;margin-top:auto;position:relative}
+.pc-t{font-size:14px;color:#c5cfe6;position:relative}
+.pc-body{display:flex;flex-direction:column;gap:12px;padding:clamp(22px,2.8vw,40px)}
+.pc-body h2{font:400 clamp(1.3rem,2vw,1.8rem)/1.22 var(--fd);color:var(--ink);text-wrap:pretty}
+.pc-body h2 a:hover{color:var(--red)}
+.pc-s{color:#2c3650;font-size:16.5px}
+.pc-auth{font-size:13.5px;color:var(--mut)}
+.pc-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:auto;padding-top:10px}
+.pc-foot .btn{gap:10px;min-height:48px;padding:12px 24px}
+.pc-chip{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:var(--morning);font-size:13px;color:var(--mut)}
+.pc-chip b{font-weight:600;color:var(--ink)}
+.pc-doi{font-size:13px;color:var(--mut);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;overflow-wrap:anywhere}
+.pc-doi:hover{color:var(--ink)}
+.pl-body .pub-cta{margin-top:clamp(36px,4vw,56px)}
+@media(max-width:759px){
+  .pc{grid-template-columns:minmax(0,1fr)}
+  .pc-plate{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:18px 20px}
+  .pc-y{font-size:2rem;margin:0 0 0 auto;order:2}
+  .pc-t{flex-basis:100%;order:3}
+  .pc-foot .btn{width:100%}
+}
