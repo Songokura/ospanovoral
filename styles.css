@@ -1039,3 +1039,6 @@ body:has(#zapis:not(.lt)) .ftr{padding-top:clamp(56px,6vw,90px);border-top:1px s
 .as-credit a:hover,.as-credit a:focus-visible{opacity:1}
 .as-credit img{width:20px;height:20px;flex:none;border-radius:5px;display:block}
 .as-credit b{font-weight:700;letter-spacing:.01em}
+/* 07.12.2026: семь карточек медперсонала - от 1440 px в одну линию, 900-1439 - 4 + 3 */
+@media(min-width:1440px){.staff-grid{grid-template-columns:repeat(7,minmax(0,1fr))}}
+@media(min-width:900px) and (max-width:1439px){.staff-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
