@@ -459,6 +459,22 @@
     $('#formOk').hidden = false;
   });
 
+  /* ---------- чтение статьи: полоса прогресса и текущий раздел в оглавлении ---------- */
+  var artBody = $('.art-body'), rbar = $('.read-bar');
+  if (artBody && rbar) {
+    var tocA = $$('.toc a'), heads = tocA.map(function (a) { return $(a.getAttribute('href')); }), rq = 0;
+    var readUpd = function () {
+      rq = 0;
+      var r = artBody.getBoundingClientRect(), vh = window.innerHeight;
+      rbar.style.setProperty('--rp', Math.min(1, Math.max(0, (vh * 0.35 - r.top) / Math.max(1, r.height - vh * 0.5))).toFixed(4));
+      var on = -1;
+      heads.forEach(function (h, i) { if (h && h.getBoundingClientRect().top < vh * 0.3) on = i; });
+      tocA.forEach(function (a, i) { a.classList.toggle('on', i === on); });
+    };
+    window.addEventListener('scroll', function () { if (!rq) rq = requestAnimationFrame(readUpd); }, { passive: true });
+    window.addEventListener('resize', readUpd); readUpd();
+  }
+
   /* ---------- стартовый язык ---------- */
   var q = /[?&]lang=(ru|kk|en)\b/.exec(location.search), saved = null;
   try { saved = localStorage.getItem('lang'); } catch (e) {}

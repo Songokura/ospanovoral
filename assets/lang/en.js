@@ -400,5 +400,21 @@ window.SITE_EN = {
   "pz.6": "Hernias",
   "pz.7": "Hyperhidrosis and Raynaud's disease",
   "hb.c": "Category&nbsp;I",
-  "hb.s2": "of medical organizations of the Republic of Kazakhstan, 2026&#8209;2029"
+  "hb.s2": "of medical organizations of the Republic of Kazakhstan, 2026&#8209;2029",
+  "pb.kick": "Research",
+  "pb.h": "Our publications",
+  "pb.lead": "Papers by Professor Ospanov and the center's surgeons in international peer-reviewed journals.",
+  "pb.all": "Read all publications",
+  "pb.read": "Read the article",
+  "pb.sci": "Research profiles",
+  "pl.h1": "Research publications",
+  "ar.type.a": "Randomized controlled trial",
+  "ar.type.b": "Multimedia article",
+  "ar.type.c": "Letter to the editor",
+  "pb.a.t": "FundoRing, Nissen or no fundoplication: a randomized trial in obesity and GERD",
+  "pb.a.s": "150 patients followed for 24 months. FundoRing gave the best results for both weight loss and heartburn.",
+  "pb.b.t": "The FundoRing technique: primary fundoplication with gastric bypass",
+  "pb.b.s": "Video article: how to form a wrap during gastric bypass that protects the esophagus from acid and bile reflux.",
+  "pb.c.t": "Gastric bypass and fundoplication: a classification of combined procedures",
+  "pb.c.s": "Letter to the editor: three types of combining gastric bypass with fundoplication and the launch of a three-year trial."
 };
