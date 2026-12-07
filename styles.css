@@ -1168,3 +1168,5 @@ html[lang="en"] .fig .ji{display:none}
 .art-body ul.dash li::before{content:"-";position:absolute;left:0;color:var(--mut)}
 .art-head h1{font-size:clamp(1.65rem,3vw,2.7rem);line-height:1.15;text-wrap:balance}
 .ar-btns .btn{text-align:left}
+.sci-l a,.pub-main .sci-l a{background:var(--red);border-color:var(--red);color:#fff;box-shadow:0 10px 30px -14px rgba(184,13,26,.7)}
+.sci-l a:hover,.pub-main .sci-l a:hover{background:#9c0b16;border-color:#9c0b16}
