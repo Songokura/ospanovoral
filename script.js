@@ -231,16 +231,38 @@
 
     /* этапы: линия и смена кадра */
     var steps = $('#steps'), stepEls = steps ? $$('.step', steps) : [], phs = $$('#stepsPh img');
-    var sv = { v: 0 };
-    if (steps) gsap.to(sv, { v: 1, ease: 'none', onUpdate: function () { steps.style.setProperty('--sp', sv.v.toFixed(3)); },
-      scrollTrigger: { trigger: steps, start: 'top 62%', end: 'bottom 62%', scrub: 0.4 } });
+    var sv = { v: 0 }, curStep = -2;
     function actStep(i) {
+      if (i === curStep) return; curStep = i;
       stepEls.forEach(function (s, j) { s.classList.toggle('act', j <= i); });
       var n = i < 0 ? 0 : +stepEls[i].getAttribute('data-ph');
       phs.forEach(function (im, j) { im.classList.toggle('on', j === n); });
     }
-    stepEls.forEach(function (el, i) {
-      ST.create({ trigger: el, start: 'top 62%', onEnter: function () { actStep(i); }, onLeaveBack: function () { actStep(i - 1); } });
+    if (steps) gsap.matchMedia().add({ wide: '(min-width:900px)', narrow: '(max-width:899px)' }, function (ctx) {
+      curStep = -2;
+      if (ctx.conditions.wide) {
+        /* десктоп: фото закреплено сбоку; кадр меняется только когда фото уже встало целиком,
+           путь закреплённого фото делится поровну между этапами, линия и точки идут вместе с ним */
+        var grid = steps.closest('.steps-grid'), ph = $('#stepsPh'), pin = ph.closest('.steps-ph');
+        var top = function () { return parseFloat(getComputedStyle(pin).top) || 110; };
+        actStep(0);
+        ST.create({ trigger: grid, start: function () { return 'top ' + top() + 'px'; },
+          end: function () { return '+=' + Math.max(1, grid.offsetHeight - ph.offsetHeight); },
+          invalidateOnRefresh: true,
+          onUpdate: function (self) {
+            var p = self.progress, N = stepEls.length;
+            steps.style.setProperty('--sp', p.toFixed(3));
+            actStep(Math.min(N - 1, Math.floor(p * N + 0.001)));
+          },
+          onRefresh: function (self) { steps.style.setProperty('--sp', self.progress.toFixed(3)); }
+        });
+      } else {
+        gsap.to(sv, { v: 1, ease: 'none', onUpdate: function () { steps.style.setProperty('--sp', sv.v.toFixed(3)); },
+          scrollTrigger: { trigger: steps, start: 'top 62%', end: 'bottom 62%', scrub: 0.4 } });
+        stepEls.forEach(function (el, i) {
+          ST.create({ trigger: el, start: 'top 62%', onEnter: function () { actStep(i); }, onLeaveBack: function () { actStep(i - 1); } });
+        });
+      }
     });
 
     window.addEventListener('load', function () {
