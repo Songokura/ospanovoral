@@ -1231,3 +1231,19 @@ html[lang="en"] .fig .ji{display:none}
 .pubs-sec .pub-go{color:var(--red);padding-top:6px}
 @media(max-width:899px){.pubs-head{flex-direction:column;align-items:flex-start}.pubs-head .pubs-all{order:2}}
 @media(max-width:899px){.pubs{gap:12px}.pubs-sec .pub{padding:16px 18px;gap:6px}.pubs-sec .pub p,.pubs-sec .pub-type{display:none}.pubs-sec .pub h3{font-size:1.02rem}.pubs-sec .pub-go{padding-top:2px;font-size:14.5px}.pubs-head .pubs-all{min-height:46px;padding:11px 20px}.pubs-head{margin-bottom:18px}}
+/* ФундоРинг: схема, анимация и пояснения (08.12.2026) */
+.fr-how{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,.5625fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start;margin-top:clamp(40px,5vw,72px)}
+.fr-how figure{margin:0}
+.fr-sch a{display:block;border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--line);cursor:zoom-in}
+.fr-sch img,.fr-vid video{display:block;width:100%;height:auto}
+.fr-vid video{border-radius:18px;background:#fff;border:1px solid var(--line);aspect-ratio:9/16}
+.fr-how figcaption{margin-top:10px;font-size:14px;line-height:1.45;color:var(--mut)}
+.fr-leg h3{font-size:clamp(1.25rem,1.8vw,1.6rem);margin-bottom:16px}
+.fr-leg ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fr-leg li{position:relative;padding:0 0 12px 22px;border-bottom:1px solid var(--line)}
+.fr-leg li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;border:2px solid #7a5a12}
+.fr-en{margin-top:14px;font-size:13.5px;color:var(--mut)}
+html[lang="en"] .fr-en{display:none}
+@media(max-width:899px){.fr-how{grid-template-columns:minmax(0,1fr) minmax(0,.75fr)}.fr-leg{grid-column:1/-1;order:-1}}
+@media(max-width:599px){.fr-how{grid-template-columns:minmax(0,1fr)}.fr-vid{max-width:340px;justify-self:center;width:100%}}
+@media(max-width:899px){.fr-how{grid-template-columns:minmax(0,.75fr) minmax(0,.5625fr);gap:14px}.fr-vid{max-width:none;justify-self:stretch}.fr-how figcaption{font-size:12.5px}.fr-sch a,.fr-vid video{border-radius:12px}}

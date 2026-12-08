@@ -475,6 +475,22 @@
     window.addEventListener('resize', readUpd); readUpd();
   }
 
+  /* ---------- видео без звука играет, пока на экране; со звуком - через кнопки плеера ---------- */
+  var autoV = $$('video[data-auto]');
+  if (autoV.length && 'IntersectionObserver' in window && !reduce) {
+    var vio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var v = e.target;
+        if (e.isIntersecting) { if (v.muted && v.paused && !v.dataset.user) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } }
+        else if (!v.paused) v.pause();
+      });
+    }, { threshold: 0.4 });
+    autoV.forEach(function (v) {
+      v.addEventListener('volumechange', function () { if (!v.muted) v.dataset.user = '1'; });
+      vio.observe(v);
+    });
+  }
+
   /* ---------- стартовый язык ---------- */
   var q = /[?&]lang=(ru|kk|en)\b/.exec(location.search), saved = null;
   try { saved = localStorage.getItem('lang'); } catch (e) {}

@@ -416,5 +416,13 @@ window.SITE_EN = {
   "pb.b.t": "The FundoRing technique: primary fundoplication with gastric bypass",
   "pb.b.s": "Video article: how to form a wrap during gastric bypass that protects the esophagus from acid and bile reflux.",
   "pb.c.t": "Gastric bypass and fundoplication: a classification of combined procedures",
-  "pb.c.s": "Letter to the editor: three types of combining gastric bypass with fundoplication and the launch of a three-year trial."
+  "pb.c.s": "Letter to the editor: three types of combining gastric bypass with fundoplication and the launch of a three-year trial.",
+  "fr.how": "How the operation works",
+  "fr.s1": "Circular wrap of 5&nbsp;cm: 2&nbsp;cm on the esophagus and 3&nbsp;cm on the gastric pouch.",
+  "fr.s2": "A further 2&nbsp;cm partial wrap - a 7&nbsp;cm ring in total.",
+  "fr.s3": "The ring is formed from the fundus of the excluded stomach - the patient's own tissue.",
+  "fr.s4": "Gastric pouch 7&nbsp;cm long and 2.5&nbsp;cm wide, gastroenterostomy 2.5&nbsp;cm.",
+  "fr.sch": "FundoRing operation diagram. Click to enlarge.",
+  "fr.vid": "Animation: how the FundoRing protects the esophagus from reflux after bypass.",
+  "fr.alt": "FundoRing operation diagram: the wrap around the esophagus and gastric pouch in gastric bypass"
 };
