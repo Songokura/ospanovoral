@@ -455,8 +455,21 @@
     [[f.name, name.length < 2], [f.phone, phone.replace(/\D/g, '').length < 10]].forEach(function (p) { p[0].classList.toggle('bad', p[1]); if (p[1] && !bad) { bad = true; p[0].focus(); } });
     if (bad) return;
     var txt = 'Здравствуйте! Заявка на консультацию. Имя: ' + name + '. Телефон: ' + phone + '. Направление: ' + f.direction.value + '. ' + f.comment.value.trim();
+    conv('form');
     window.open(WA + encodeURIComponent(txt.trim()), '_blank', 'noopener');
     $('#formOk').hidden = false;
+  });
+
+  /* ---------- конверсии Google Ads: звонок, WhatsApp/почта, форма ---------- */
+  function conv(kind) {
+    if (typeof window.gtag !== 'function') return;
+    var id = { tel: '93agCP2g6ccdEK3g7q9F', contact: 'sxqhCOH568cdEK3g7q9F', form: '6DEVCPLG7scdEK3g7q9F' }[kind];
+    window.gtag('event', 'conversion', { send_to: 'AW-18622427181/' + id, value: 1.0, currency: 'USD', transport_type: 'beacon' });
+  }
+  d.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="https://wa.me"], a[href^="mailto:"]');
+    if (!a) return;
+    conv(a.getAttribute('href').indexOf('tel:') === 0 ? 'tel' : 'contact');
   });
 
   /* ---------- чтение статьи: полоса прогресса и текущий раздел в оглавлении ---------- */
