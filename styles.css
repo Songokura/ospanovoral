@@ -1247,3 +1247,4 @@ html[lang="en"] .fr-en{display:none}
 @media(max-width:899px){.fr-how{grid-template-columns:minmax(0,1fr) minmax(0,.75fr)}.fr-leg{grid-column:1/-1;order:-1}}
 @media(max-width:599px){.fr-how{grid-template-columns:minmax(0,1fr)}.fr-vid{max-width:340px;justify-self:center;width:100%}}
 @media(max-width:899px){.fr-how{grid-template-columns:minmax(0,.75fr) minmax(0,.5625fr);gap:14px}.fr-vid{max-width:none;justify-self:stretch}.fr-how figcaption{font-size:12.5px}.fr-sch a,.fr-vid video{border-radius:12px}}
+.ftr-lic{font-size:13px;opacity:.85}.ftr-lic a{text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
