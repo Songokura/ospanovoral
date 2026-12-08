@@ -1215,3 +1215,19 @@ html[lang="en"] .fig .ji{display:none}
 .pubs-sec .pub{background:rgba(255,255,255,.06);border-color:rgba(233,196,106,.22);box-shadow:0 30px 60px -40px rgba(0,0,0,.7)}
 .pubs-sec .pub:hover{background:rgba(255,255,255,.1);border-color:rgba(233,196,106,.45)}
 .pubs-sec .pub{border-top:2px solid var(--gold)}
+/* «Наши публикации»: компактно, раздел в один экран, светлые карточки на тёмном (08.12.2026) */
+.sec.pubs-sec{padding:clamp(48px,5vw,76px) 0}
+.pubs-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px 40px;margin-bottom:clamp(24px,2.6vw,36px)}
+.pubs-head .kick{margin-bottom:12px}
+.pubs-head h2{font-size:clamp(1.9rem,3.2vw,2.8rem)}
+.pubs-head .lead{margin-top:10px}
+.pubs-head .pubs-all{margin:0;flex:none;gap:10px}
+.pubs-sec .pub,.pubs-sec .pub:hover{background:#f7f3ec;color:var(--ward);border:0;border-top:3px solid var(--gold);box-shadow:0 24px 50px -30px rgba(0,0,0,.8);padding:clamp(20px,1.8vw,26px);gap:8px}
+.pubs-sec .pub:hover{background:#fff;box-shadow:0 30px 60px -28px rgba(233,196,106,.35)}
+.pubs-sec .pub-j{color:#7a5a12}
+.pubs-sec .pub-type{color:#4d5870;font-size:13px}
+.pubs-sec .pub h3{color:var(--ward);font-size:clamp(1.05rem,1.25vw,1.2rem);line-height:1.28;margin-top:2px}
+.pubs-sec .pub p{color:#3b4660;font-size:14.5px;line-height:1.5}
+.pubs-sec .pub-go{color:var(--red);padding-top:6px}
+@media(max-width:899px){.pubs-head{flex-direction:column;align-items:flex-start}.pubs-head .pubs-all{order:2}}
+@media(max-width:899px){.pubs{gap:12px}.pubs-sec .pub{padding:16px 18px;gap:6px}.pubs-sec .pub p,.pubs-sec .pub-type{display:none}.pubs-sec .pub h3{font-size:1.02rem}.pubs-sec .pub-go{padding-top:2px;font-size:14.5px}.pubs-head .pubs-all{min-height:46px;padding:11px 20px}.pubs-head{margin-bottom:18px}}
