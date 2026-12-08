@@ -1208,3 +1208,10 @@ html[lang="en"] .fig .ji{display:none}
   .pc-t{flex-basis:100%;order:3}
   .pc-foot .btn{width:100%}
 }
+/* раздел «Наши публикации» на главной выделен своим фоном (08.12.2026) */
+.pubs-sec{border-top:0;background:radial-gradient(70% 60% at 88% 0%,rgba(233,196,106,.16),transparent 60%),radial-gradient(60% 50% at 0% 100%,rgba(184,13,26,.12),transparent 60%),linear-gradient(180deg,#0f1d3d,#0a1430)}
+.pubs-sec::before,.pubs-sec::after{content:"";position:absolute;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(233,196,106,.55),transparent)}
+.pubs-sec::before{top:0}.pubs-sec::after{bottom:0}
+.pubs-sec .pub{background:rgba(255,255,255,.06);border-color:rgba(233,196,106,.22);box-shadow:0 30px 60px -40px rgba(0,0,0,.7)}
+.pubs-sec .pub:hover{background:rgba(255,255,255,.1);border-color:rgba(233,196,106,.45)}
+.pubs-sec .pub{border-top:2px solid var(--gold)}
